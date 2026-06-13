@@ -17,6 +17,7 @@ import {
   X, 
   ArrowUpRight
 } from "lucide-react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 export default function App() {
   // --- UI & Modal States ---
@@ -746,6 +747,9 @@ export default function App() {
         onClose={() => setIsCheckoutOpen(false)} 
         onSuccess={handleCheckoutSuccess} 
       />
+
+      {/* 15. VERCEL SPEED INSIGHTS */}
+      <SpeedInsights />
 
     </div>
   );
