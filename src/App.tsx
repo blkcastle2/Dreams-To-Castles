@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { TicketData } from "./types";
 import { TESTIMONIALS } from "./data";
 import Countdown from "./components/Countdown";
@@ -747,6 +748,7 @@ export default function App() {
         onSuccess={handleCheckoutSuccess} 
       />
 
+      <Analytics />
     </div>
   );
 }
