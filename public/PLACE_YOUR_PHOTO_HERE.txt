@@ -1,0 +1,6 @@
+To use your actual original photograph for the teacher bio section:
+1. Drag and drop your image file from your computer into this 'public' folder inside the file explorer.
+2. Ensure you rename the file exactly to:
+   teacher.jpg
+
+The moment you do, the website will automatically load and display your direct photo instead of the backup profile!

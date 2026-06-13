@@ -1,0 +1,6 @@
+{
+  "name": "Dreams To Castles",
+  "description": "Live Workshop for Creators, Entrepreneurs & Beauty Professionals - Turn what you already know into content, digital products, and income online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
